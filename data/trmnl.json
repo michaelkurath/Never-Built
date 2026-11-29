@@ -67,7 +67,7 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-orion-master-2x1.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-orion-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-orion-master-2x1.jpg",
-      "image_alt": "Artistic reconstruction of PROJECT ORION in monochrome engraving style.",
+      "image_alt": "Artistic reconstruction interpreting the unbuilt Project Orion spacecraft; not the real Hot Rod test vehicle.",
       "image_kind": "ai_artistic_reconstruction",
       "verified_on": "2026-10-07",
       "additional_sources": [
@@ -79,7 +79,9 @@
           "name": "Smithsonian National Air and Space Museum",
           "url": "https://airandspace.si.edu/collection-objects/propulsion-test-vehicle-project-orion/nasm_A19721008000"
         }
-      ]
+      ],
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/project-orion-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/project-orion-portrait.jpg"
     },
     {
       "id": "boeing-2707",
