@@ -1,5 +1,9 @@
 # Exhibit artwork
 
+## 29 November 2026 — Project Orion Frame artwork
+
+See the [artwork record](FRAME_ART_PROJECT_ORION_2026-11-29.md) for source verification, generation prompts and both colour exports.
+
 ## 28 November 2026 — Guggenheim Helsinki Frame artwork
 
 See the [artwork record](FRAME_ART_GUGGENHEIM_HELSINKI_2026-11-28.md) for source verification, generation prompts and both colour exports.
