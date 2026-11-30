@@ -1,5 +1,9 @@
 # Exhibit artwork
 
+## 30 November 2026 — Mills’s Colonnade Frame artwork
+
+See the [artwork record](FRAME_ART_WASHINGTON_MONUMENT_COLONNADE_2026-11-30.md) for source verification, generation prompts and both colour exports.
+
 ## 29 November 2026 — Project Orion Frame artwork
 
 See the [artwork record](FRAME_ART_PROJECT_ORION_2026-11-29.md) for source verification, generation prompts and both colour exports.

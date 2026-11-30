@@ -1737,10 +1737,12 @@
       "exhibit": "036",
       "verified_on": "2026-11-07",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Original monochrome interpretive model of Mills’s never-built circular colonnade surrounding an obelisk.",
+      "image_alt": "Artistic reconstruction interpreting Mills’s never-built Washington Monument colonnade; not the completed monument or an archival model.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/washington-monument-colonnade.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/washington-monument-colonnade-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/washington-monument-colonnade-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/washington-monument-colonnade-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/washington-monument-colonnade-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/washington-monument-colonnade-portrait.jpg"
     },
     {
       "id": "hl-20-personnel-launch-system",
