@@ -1,5 +1,9 @@
 # Exhibit artwork
 
+## 1 December 2026 — The Peak Frame artwork
+
+See the [artwork record](FRAME_ART_THE_PEAK_2026-12-01.md) for source verification, generation prompts and both colour exports.
+
 ## 30 November 2026 — Mills’s Colonnade Frame artwork
 
 See the [artwork record](FRAME_ART_WASHINGTON_MONUMENT_COLONNADE_2026-11-30.md) for source verification, generation prompts and both colour exports.

@@ -1439,12 +1439,14 @@
       },
       "visual_brief": "Layered cantilevered plates and artificial geology above a steep Hong Kong hillside; treat paintings and the model as proposal records, not a built club.",
       "verified_on": "2026-11-01",
-      "image_alt": "Original monochrome architectural-model interpretation of the unbuilt Peak leisure club as stacked cantilevered plates in steep terrain.",
+      "image_alt": "Artistic reconstruction interpreting The Peak’s unbuilt club proposal as an imagined maquette of cantilevered planes and steep terrain.",
       "image_kind": "ai_artistic_reconstruction",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/the-peak-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/the-peak-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/the-peak.jpg",
-      "exhibit": "030"
+      "exhibit": "030",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/the-peak-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/the-peak-portrait.jpg"
     },
     {
       "id": "jupiter-icy-moons-orbiter",
