@@ -274,11 +274,13 @@
       "researched_on": "2026-10-07",
       "image_kind": "ai_artistic_reconstruction",
       "exhibit": "007",
-      "image_alt": "Artistic reconstruction of the unbuilt VentureStar lifting body with its broad linear aerospike base.",
+      "image_alt": "Artistic reconstruction of the unbuilt full-size VentureStar lifting-body proposal as an imagined museum model; not X-33 hardware.",
       "verified_on": "2026-10-08",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/venturestar-standard-4x3.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/venturestar-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/venturestar-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/venturestar-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/venturestar-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/venturestar-portrait.jpg"
     },
     {
       "id": "tatlins-tower",

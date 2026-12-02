@@ -1,5 +1,9 @@
 # Exhibit artwork
 
+## 2 December 2026 — VentureStar Frame artwork
+
+See the [artwork record](FRAME_ART_VENTURESTAR_2026-12-02.md) for source verification, generation prompts and both colour exports.
+
 ## 1 December 2026 — The Peak Frame artwork
 
 See the [artwork record](FRAME_ART_THE_PEAK_2026-12-01.md) for source verification, generation prompts and both colour exports.
