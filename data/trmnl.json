@@ -1394,11 +1394,13 @@
       },
       "visual_brief": "Original model-like interpretation of layered angular plates and auditorium volumes; do not copy a specific Foundation artwork or portray a completed bay building.",
       "exhibit": "029",
-      "image_alt": "Original monochrome architectural-model interpretation of the unbuilt Cardiff Bay Opera House competition design.",
+      "image_alt": "Artistic reconstruction interpreting the unbuilt Cardiff Bay Opera House as an imagined architectural maquette, not a completed building.",
       "image_kind": "ai_artistic_reconstruction",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/cardiff-bay-opera-house-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/cardiff-bay-opera-house-master-2x1.jpg",
-      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/cardiff-bay-opera-house-standard-4x3.jpg"
+      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/cardiff-bay-opera-house-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/cardiff-bay-opera-house-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/cardiff-bay-opera-house-portrait.jpg"
     },
     {
       "id": "the-peak",
