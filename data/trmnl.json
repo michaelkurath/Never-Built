@@ -1100,7 +1100,9 @@
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/plan-voisin-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/plan-voisin-standard-4x3.jpg",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Artistic monochrome model-like reconstruction of Plan Voisin’s cruciform towers and geometric parkland beside old Paris and the Seine."
+      "image_alt": "Artistic reconstruction of an imagined partial-study maquette interpreting the unbuilt Plan Voisin, with cruciform towers and parkland; not the full eighteen-tower scheme.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/plan-voisin-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/plan-voisin-portrait.jpg"
     },
     {
       "id": "volkshalle",
