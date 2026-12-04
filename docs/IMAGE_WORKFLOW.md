@@ -1,5 +1,9 @@
 # Exhibit artwork
 
+## 4 December 2026 — Plan Voisin Frame artwork
+
+See the [artwork record](FRAME_ART_PLAN_VOISIN_2026-12-04.md) for source verification, generation prompts and both colour exports.
+
 ## 3 December 2026 — Cardiff Bay Opera House Frame artwork
 
 See the [artwork record](FRAME_ART_CARDIFF_BAY_OPERA_HOUSE_2026-12-03.md) for source verification, generation prompts and both colour exports.
