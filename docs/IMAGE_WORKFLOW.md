@@ -316,3 +316,5 @@ Exports are `atlantropa-master-2x1.jpg` (1600×800) and `atlantropa-standard-4x3
 ## 30 October 2026 — NEWTON'S CENOTAPH
 
 Original built-in monochrome artwork. Full prompt and exports: [image record](IMAGE_UPDATE_2026-10-30.md). Inspect all 12 device layouts before merge.
+
+- 2026-12-05 · [london-garden-bridge Frame artwork and prompts](FRAME_ART_LONDON_GARDEN_BRIDGE_2026-12-05.md)
