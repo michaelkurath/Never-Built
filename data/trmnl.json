@@ -1295,11 +1295,13 @@
       "visual_brief": "Original model-like interpretation of a low planted pedestrian deck on flared piers over the Thames; clearly a proposal, not a completed London crossing.",
       "exhibit": "027",
       "verified_on": "2026-10-27",
-      "image_alt": "Artistic monochrome presentation model of the unbuilt London Garden Bridge, showing a planted pedestrian deck on two flared river piers.",
+      "image_alt": "Artistic reconstruction of a model of the proposed London Garden Bridge with two flared piers and a planted deck.",
       "image_kind": "ai_artistic_reconstruction",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/london-garden-bridge-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/london-garden-bridge-master-2x1.jpg",
-      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/london-garden-bridge-standard-4x3.jpg"
+      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/london-garden-bridge-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/london-garden-bridge-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/london-garden-bridge-portrait.jpg"
     },
     {
       "id": "newtons-cenotaph",
