@@ -318,3 +318,5 @@ Exports are `atlantropa-master-2x1.jpg` (1600×800) and `atlantropa-standard-4x3
 Original built-in monochrome artwork. Full prompt and exports: [image record](IMAGE_UPDATE_2026-10-30.md). Inspect all 12 device layouts before merge.
 
 - 2026-12-05 · [london-garden-bridge Frame artwork and prompts](FRAME_ART_LONDON_GARDEN_BRIDGE_2026-12-05.md)
+
+- 2026-12-06 · [gordon-strong-automobile-objective Frame artwork and prompts](FRAME_ART_GORDON_STRONG_AUTOMOBILE_OBJECTIVE_2026-12-06.md)

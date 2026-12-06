@@ -2118,13 +2118,15 @@
           "supports": "Records the rejection of Wright’s design and the conventional park built instead."
         }
       ],
-      "image_alt": "Original monochrome model-style interpretation of Wright’s unbuilt summit planetarium and spiral roads.",
+      "image_alt": "Artistic reconstruction of Wright’s unbuilt spiral automobile ramps and planetarium.",
       "image_kind": "ai_artistic_reconstruction",
       "verified_on": "2026-11-14",
       "exhibit": "043",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/gordon-strong-automobile-objective.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/gordon-strong-automobile-objective-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/gordon-strong-automobile-objective-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/gordon-strong-automobile-objective-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/gordon-strong-automobile-objective-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/gordon-strong-automobile-objective-portrait.jpg"
     },
     {
       "id": "crystal-heights",
