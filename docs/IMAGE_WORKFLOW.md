@@ -320,3 +320,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-05 · [london-garden-bridge Frame artwork and prompts](FRAME_ART_LONDON_GARDEN_BRIDGE_2026-12-05.md)
 
 - 2026-12-06 · [gordon-strong-automobile-objective Frame artwork and prompts](FRAME_ART_GORDON_STRONG_AUTOMOBILE_OBJECTIVE_2026-12-06.md)
+
+- 2026-12-07 · [hermes-spaceplane Frame artwork and prompts](FRAME_ART_HERMES_SPACEPLANE_2026-12-07.md)

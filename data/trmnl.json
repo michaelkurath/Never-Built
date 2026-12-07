@@ -2068,11 +2068,13 @@
       },
       "exhibit": "042",
       "verified_on": "2026-11-13",
-      "image_alt": "Original monochrome interpretation of the 1987 CNES Hermès full-scale nonflying display mockup on stands.",
+      "image_alt": "Artistic reconstruction of The full-scale Hermès display mockup on supports in an imagined hangar.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/hermes-spaceplane.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hermes-spaceplane-master-2x1.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hermes-spaceplane-standard-4x3.jpg",
-      "image_kind": "ai_artistic_reconstruction"
+      "image_kind": "ai_artistic_reconstruction",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/hermes-spaceplane-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/hermes-spaceplane-portrait.jpg"
     },
     {
       "id": "gordon-strong-automobile-objective",
