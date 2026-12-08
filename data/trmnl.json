@@ -899,7 +899,9 @@
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/walking-city-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/walking-city-standard-4x3.jpg",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Artistic monochrome interpretation of an unbuilt Walking City pod with faceted roof volumes and telescopic supports."
+      "image_alt": "Artistic reconstruction of An imagined Walking City habitation pod on long legs.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/walking-city-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/walking-city-portrait.jpg"
     },
     {
       "id": "guggenheim-helsinki",
