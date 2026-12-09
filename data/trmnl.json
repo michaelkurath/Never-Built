@@ -1200,7 +1200,9 @@
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/saarinen-tribune-tower-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/saarinen-tribune-tower-standard-4x3.jpg",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Artistic monochrome planning-model interpretation of Saarinen’s unbuilt tapered Tribune Tower competition entry."
+      "image_alt": "Artistic reconstruction of A stepped ivory architectural study model of Eliel Saarinen’s unbuilt Tribune Tower.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/saarinen-tribune-tower-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/saarinen-tribune-tower-portrait.jpg"
     },
     {
       "id": "hyperloop-one-commercial-system",
