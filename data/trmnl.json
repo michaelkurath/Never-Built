@@ -2183,13 +2183,15 @@
           "supports": "Documents a later exhibition model, not construction."
         }
       ],
-      "image_alt": "Original model-style engraving of Wright’s proposed Crystal Heights towers on a terraced base.",
+      "image_alt": "Artistic reconstruction of An imagined study model of Crystal Heights with banded towers and terraces.",
       "image_kind": "ai_artistic_reconstruction",
       "verified_on": "2026-11-15",
       "exhibit": "044",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/crystal-heights.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/crystal-heights-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/crystal-heights-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/crystal-heights-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/crystal-heights-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/crystal-heights-portrait.jpg"
     }
   ]
 }

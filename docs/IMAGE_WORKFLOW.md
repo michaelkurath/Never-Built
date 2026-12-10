@@ -326,3 +326,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-08 · [walking-city Frame artwork and prompts](FRAME_ART_WALKING_CITY_2026-12-08.md)
 
 - 2026-12-09 · [saarinen-tribune-tower Frame artwork and prompts](FRAME_ART_SAARINEN_TRIBUNE_TOWER_2026-12-09.md)
+
+- 2026-12-10 · [crystal-heights Frame artwork and prompts](FRAME_ART_CRYSTAL_HEIGHTS_2026-12-10.md)
