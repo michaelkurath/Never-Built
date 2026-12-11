@@ -328,3 +328,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-09 · [saarinen-tribune-tower Frame artwork and prompts](FRAME_ART_SAARINEN_TRIBUNE_TOWER_2026-12-09.md)
 
 - 2026-12-10 · [crystal-heights Frame artwork and prompts](FRAME_ART_CRYSTAL_HEIGHTS_2026-12-10.md)
+
+- 2026-12-11 · [dome-over-manhattan Frame artwork and prompts](FRAME_ART_DOME_OVER_MANHATTAN_2026-12-11.md)

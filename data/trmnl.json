@@ -1004,7 +1004,9 @@
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/dome-over-manhattan-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/dome-over-manhattan-standard-4x3.jpg",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Artistic monochrome reconstruction of a vast transparent geodesic dome enclosing a mid-century Midtown Manhattan skyline."
+      "image_alt": "Artistic reconstruction of An imagined study model of a geodesic dome over Midtown Manhattan.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/dome-over-manhattan-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/dome-over-manhattan-portrait.jpg"
     },
     {
       "id": "broadacre-city",
