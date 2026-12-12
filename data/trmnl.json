@@ -1646,13 +1646,15 @@
         "rated_on": "2026-11-05",
         "note": "Excellent institutional record and memorable conservation outcome; architecture is already heavily represented and any artwork must avoid inventing a definitive plan."
       },
-      "image_alt": "Original monochrome interpretation of the unbuilt Mineral King resort as a small alpine planning diorama.",
+      "image_alt": "Artistic reconstruction of the Mineral King proposal as a mountain-resort maquette.",
       "image_kind": "ai_artistic_reconstruction",
       "verified_on": "2026-11-05",
       "exhibit": "034",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/disney-mineral-king.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/disney-mineral-king-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/disney-mineral-king-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/disney-mineral-king-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/disney-mineral-king-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/disney-mineral-king-portrait.jpg"
     },
     {
       "id": "comet-rendezvous-asteroid-flyby",
