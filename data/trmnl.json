@@ -1868,10 +1868,12 @@
       "exhibit": "038",
       "verified_on": "2026-11-09",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Original monochrome planning-diorama interpretation of the proposed complete SSC racetrack tunnel ring with parallel magnet paths, shafts and service buildings.",
+      "image_alt": "Artistic reconstruction of the proposed Texas Super Collider as an underground racetrack cutaway.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/superconducting-super-collider.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/superconducting-super-collider-master-2x1.jpg",
-      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/superconducting-super-collider-standard-4x3.jpg"
+      "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/superconducting-super-collider-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/superconducting-super-collider-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/superconducting-super-collider-portrait.jpg"
     },
     {
       "id": "babbage-analytical-engine",
