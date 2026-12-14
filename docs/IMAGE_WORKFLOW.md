@@ -334,3 +334,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-12 · [disney-mineral-king Frame artwork and prompts](FRAME_ART_DISNEY_MINERAL_KING_2026-12-12.md)
 
 - 2026-12-13 · [superconducting-super-collider Frame artwork and prompts](FRAME_ART_SUPERCONDUCTING_SUPER_COLLIDER_2026-12-13.md)
+
+- 2026-12-14 · [hyperloop-one-commercial-system Frame artwork and prompts](FRAME_ART_HYPERLOOP_ONE_COMMERCIAL_SYSTEM_2026-12-14.md)
