@@ -1249,10 +1249,12 @@
       "exhibit": "026",
       "verified_on": "2026-10-26",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Artistic monochrome cutaway presentation model of a test tube and pod illustrating Hyperloop One’s unbuilt commercial-system vision.",
+      "image_alt": "Artistic reconstruction of an imagined cutaway model of a passenger pod inside the proposed Hyperloop tube.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hyperloop-one-commercial-system-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hyperloop-one-commercial-system-master-2x1.jpg",
-      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hyperloop-one-commercial-system-standard-4x3.jpg"
+      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/hyperloop-one-commercial-system-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/hyperloop-one-commercial-system-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/hyperloop-one-commercial-system-portrait.jpg"
     },
     {
       "id": "london-garden-bridge",
