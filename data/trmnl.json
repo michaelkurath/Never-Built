@@ -1592,12 +1592,14 @@
       },
       "visual_brief": "An original model-like tetrahedral megastructure rising from a plain presentation base; do not copy MoMA’s perspective or depict an inhabited completed city.",
       "verified_on": "2026-11-04",
-      "image_alt": "Original monochrome architectural engraving of one complete tetrahedral floating-city concept model with truss lattice, harbor opening and plain plinth.",
+      "image_alt": "Artistic reconstruction of the proposed floating Tetrahedron City as an imagined model, with an interior harbour.",
       "image_kind": "ai_artistic_reconstruction",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/tetrahedron-city-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/tetrahedron-city-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/tetrahedron-city.jpg",
-      "exhibit": "033"
+      "exhibit": "033",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/tetrahedron-city-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/tetrahedron-city-portrait.jpg"
     },
     {
       "id": "disney-mineral-king",
