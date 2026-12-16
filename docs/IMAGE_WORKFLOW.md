@@ -338,3 +338,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-14 · [hyperloop-one-commercial-system Frame artwork and prompts](FRAME_ART_HYPERLOOP_ONE_COMMERCIAL_SYSTEM_2026-12-14.md)
 
 - 2026-12-15 · [tetrahedron-city Frame artwork and prompts](FRAME_ART_TETRAHEDRON_CITY_2026-12-15.md)
+
+- 2026-12-16 · [atlantropa Frame artwork and prompts](FRAME_ART_ATLANTROPA_2026-12-16.md)

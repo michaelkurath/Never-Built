@@ -1,0 +1,13 @@
+# ATLANTROPA · 16 December 2026
+
+[Deutsches Museum](https://blog.deutsches-museum.de/2018/02/28/ein-mann-und-das-meer) documents Herman Sörgel’s unbuilt Atlantropa plan and preserves original maps and drawings. Its [archive bulletin](https://www.deutsches-museum.de/assets/Forschung/Archiv/Download/Archiv-Info/ARCHIV-info_2020_Heft_2.pdf) describes plans for a later 3D visualisation. The references reviewed establish no completed civil works or operational prototype. The artwork depicts an imagined tabletop model of the proposed Gibraltar dam with schematic coastlines and an exaggerated difference in water levels.
+
+Original artistic reconstructions generated with OpenAI ImageGen. Separate landscape and portrait compositions. RGB JPEG, Lanczos fit, embedded sRGB, quality 83, and 4:4:4 chroma. Physical Spectra 6 review remains pending.
+
+## [Landscape](../assets/exhibits/frame/atlantropa-landscape.jpg) · 2560 × 1440
+
+Original architectural gouache and ink illustration of an imagined tabletop museum model for Hermann Sörgel’s unbuilt Atlantropa. The narrow Strait of Gibraltar between two ochre rocky shores with a single broad low graceful concrete dam bridging from Iberia to North Africa, deep Atlantic blue on one side and a stylised lower teal Mediterranean basin with pale exposed shoreline on the other. Simplified concept model on a visible wood plinth, no accurate engineering claims, no map labels, no text. Limited teal, ochre, white and blue palette, readable monument silhouette. Wide 16:9 oblique near aerial view, dam across the lower left and middle, plinth visible and quiet warm cream museum backdrop across upper right. Full-bleed TRMNL Frame artwork, leave upper-right caption area quiet. No overlay or watermark.
+
+## [Portrait](../assets/exhibits/frame/atlantropa-portrait.jpg) · 1440 × 2560
+
+Original architectural gouache and ink illustration of an imagined tabletop museum model for Hermann Sörgel’s unbuilt Atlantropa. The narrow Strait of Gibraltar between two ochre rocky shores with a single broad low graceful concrete dam bridging from Iberia to North Africa, deep Atlantic blue on one side and a stylised lower teal Mediterranean basin with pale exposed shoreline on the other. Simplified concept model on a visible wood plinth, no accurate engineering claims, no map labels, no text. Limited teal, ochre, white and blue palette, readable monument silhouette. Tall 9:16 independently composed from lower viewpoint at another corner, sweeping strait diagonally through lower two-thirds, dam prominent, cream negative space at upper right, visible plinth in foreground. Full-bleed TRMNL Frame artwork, leave upper-right caption area quiet. No overlay or watermark.
