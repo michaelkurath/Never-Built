@@ -340,3 +340,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-15 · [tetrahedron-city Frame artwork and prompts](FRAME_ART_TETRAHEDRON_CITY_2026-12-15.md)
 
 - 2026-12-16 · [atlantropa Frame artwork and prompts](FRAME_ART_ATLANTROPA_2026-12-16.md)
+
+- 2026-12-17 · [british-rail-space-vehicle Frame artwork and prompts](FRAME_ART_BRITISH_RAIL_SPACE_VEHICLE_2026-12-17.md)
