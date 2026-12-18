@@ -1711,10 +1711,12 @@
       "image_kind": "ai_artistic_reconstruction",
       "exhibit": "035",
       "verified_on": "2026-11-06",
-      "image_alt": "Original monochrome interpretation of the CRAF Mariner Mark II concept as a display model, with dish antenna and magnetometer boom.",
+      "image_alt": "Artistic reconstruction of an imagined display model of the CRAF spacecraft with a dish and boom.",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/comet-rendezvous-asteroid-flyby.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/comet-rendezvous-asteroid-flyby-standard-4x3.jpg",
-      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/comet-rendezvous-asteroid-flyby-master-2x1.jpg"
+      "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/comet-rendezvous-asteroid-flyby-master-2x1.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/comet-rendezvous-asteroid-flyby-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/comet-rendezvous-asteroid-flyby-portrait.jpg"
     },
     {
       "id": "washington-monument-colonnade",
