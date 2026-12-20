@@ -1500,13 +1500,15 @@
         "rated_on": "2026-11-02",
         "note": "Editorial rating after checking the linked primary source. Image and device review remain pending."
       },
-      "image_alt": "Original monochrome museum-model interpretation of the cancelled Jupiter Icy Moons Orbiter with a long truss, coolant radiators, separated power module and electric thrusters.",
+      "image_alt": "Artistic reconstruction of an imagined Jupiter Icy Moons Orbiter presentation model with a long truss.",
       "image_kind": "ai_artistic_reconstruction",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/jupiter-icy-moons-orbiter-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/jupiter-icy-moons-orbiter-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/jupiter-icy-moons-orbiter.jpg",
       "exhibit": "031",
-      "verified_on": "2026-11-02"
+      "verified_on": "2026-11-02",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/jupiter-icy-moons-orbiter-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/jupiter-icy-moons-orbiter-portrait.jpg"
     },
     {
       "id": "british-rail-space-vehicle",

@@ -346,3 +346,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-18 · [comet-rendezvous-asteroid-flyby Frame artwork and prompts](FRAME_ART_COMET_RENDEZVOUS_ASTEROID_FLYBY_2026-12-18.md)
 
 - 2026-12-19 · [rockwell-x-30 Frame artwork and prompts](FRAME_ART_ROCKWELL_X_30_2026-12-19.md)
+
+- 2026-12-20 · [jupiter-icy-moons-orbiter Frame artwork and prompts](FRAME_ART_JUPITER_ICY_MOONS_ORBITER_2026-12-20.md)
