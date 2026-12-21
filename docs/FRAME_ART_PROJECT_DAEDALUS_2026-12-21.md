@@ -1,0 +1,13 @@
+# PROJECT DAEDALUS · 21 December 2026
+
+The [British Interplanetary Society](https://www.bis-space.com/technical-projects/) records the completed Daedalus feasibility study. The proposed interstellar spacecraft remained unbuilt. [Initiative for Interstellar Studies](https://i4is.org/what-we-do/other/) documents Terry Regan's scratch-built display replica. Its [Principium account](https://i4is.org/wp-content/uploads/2017/01/Principium_13-May_2016.pdf#page=11) reports an approximately 1:450 scale. The Frame artwork is an imagined museum presentation.
+
+Original artistic reconstructions generated with OpenAI ImageGen. Separate compositions exported as RGB JPEG with embedded sRGB, Lanczos fit, quality 83 and 4:4:4 chroma. Physical Spectra 6 review remains pending.
+
+## [Landscape](../assets/exhibits/frame/project-daedalus-landscape.jpg) · 2560 × 1440
+
+Original architectural gouache artistic reconstruction of an imagined museum display model of the British Interplanetary Society's unbuilt 1970s Project Daedalus. Depict a two-stage uncrewed interstellar probe: paired staging geometry with a very large flared aft reaction chamber, a smaller coaxial forward stage, clustered rounded propellant tanks held by silver open truss, blunt shield at the nose. Restrained silver, soft oxide red highlights and warm oatmeal matte wall, brass mounts on an oak display base, precise silhouettes and understated paper grain. Exterior only, no diagrams, cutaways, technical labels, text, stars, watermarks or borders. Wide 16:9 wide three-quarter side view across a low oak pedestal. Aft bell on left fills lower left, lighter forward tanks extend toward right centre. Quiet open wall upper right.
+
+## [Portrait](../assets/exhibits/frame/project-daedalus-portrait.jpg) · 1440 × 2560
+
+Original architectural gouache artistic reconstruction of an imagined museum display model of the British Interplanetary Society's unbuilt 1970s Project Daedalus. Depict a two-stage uncrewed interstellar probe: paired staging geometry with a very large flared aft reaction chamber, a smaller coaxial forward stage, clustered rounded propellant tanks held by silver open truss, blunt shield at the nose. Restrained silver, soft oxide red highlights and warm oatmeal matte wall, brass mounts on an oak display base, precise silhouettes and understated paper grain. Exterior only, no diagrams, cutaways, technical labels, text, stars, watermarks or borders. Tall 9:16 distinct close, dramatic oblique view looking forward from near the large open aft bell. Plinth in lower field, visual mass left-centre and nose receding up-left, quiet even oatmeal wall in upper right.
