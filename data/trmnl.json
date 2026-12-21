@@ -230,7 +230,9 @@
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-daedalus-master-2x1.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-daedalus-master-2x1.jpg",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/project-daedalus-standard-4x3.jpg",
-      "image_alt": "Artistic reconstruction of the uncrewed two-stage Daedalus fusion probe with engine bells, fuel tanks and truss."
+      "image_alt": "Artistic reconstruction of the uncrewed two-stage Daedalus fusion probe with engine bells, fuel tanks and truss.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/project-daedalus-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/project-daedalus-portrait.jpg"
     },
     {
       "id": "venturestar",
