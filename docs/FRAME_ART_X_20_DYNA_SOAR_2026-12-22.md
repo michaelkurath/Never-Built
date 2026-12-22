@@ -1,6 +1,6 @@
 # X-20 DYNA-SOAR · 22 December 2026
 
-[NASA's X-vehicle history](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4531.pdf#page=28) documents cancellation before the first flight vehicle was finished. [Boeing's history](https://secure.boeingimages.com/asset-management/2F3XC5OBANI) documents the mock-up and partly completed prototype, later scrapped. The [Smithsonian](https://www.si.edu/object/model-space-plane-wind-tunnel-x-20-dyna-soar%3Anasm_A19791301000) preserves a separate Boeing wind-tunnel model. The Frame images interpret the experimental glider as an imagined museum maquette.
+[NASA's X-vehicle history](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4531.pdf#page=28) documents cancellation before the first flight vehicle was finished. [Boeing's history](https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf#page=200) documents the mock-up and partly completed prototype, later scrapped. The [Smithsonian](https://www.si.edu/object/model-space-plane-wind-tunnel-x-20-dyna-soar%3Anasm_A19791301000) preserves a separate Boeing wind-tunnel model. The Frame images interpret the experimental glider as an imagined museum maquette.
 
 Original artistic reconstructions generated with OpenAI ImageGen. Separate compositions exported as RGB JPEG with embedded sRGB, Lanczos fit, quality 83 and 4:4:4 chroma. Physical Spectra 6 review remains pending.
 
