@@ -529,7 +529,9 @@
       "image_alt": "Artistic reconstruction of the proposed Manned Orbiting Laboratory with Gemini-B capsule in Earth orbit.",
       "image_url_standard": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/manned-orbiting-laboratory-standard-4x3.jpg",
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/manned-orbiting-laboratory-master-2x1.jpg",
-      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/manned-orbiting-laboratory-standard-4x3.jpg"
+      "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/manned-orbiting-laboratory-standard-4x3.jpg",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/manned-orbiting-laboratory-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/manned-orbiting-laboratory-portrait.jpg"
     },
     {
       "id": "sea-dragon",
