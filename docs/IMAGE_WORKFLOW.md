@@ -352,3 +352,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-21 · [project-daedalus Frame artwork and prompts](FRAME_ART_PROJECT_DAEDALUS_2026-12-21.md)
 
 - 2026-12-22 · [x-20-dyna-soar Frame artwork and prompts](FRAME_ART_X_20_DYNA_SOAR_2026-12-22.md)
+
+- 2026-12-23 · [manned-orbiting-laboratory Frame artwork and prompts](FRAME_ART_MANNED_ORBITING_LABORATORY_2026-12-23.md)
