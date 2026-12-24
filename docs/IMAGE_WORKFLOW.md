@@ -354,3 +354,5 @@ Original built-in monochrome artwork. Full prompt and exports: [image record](IM
 - 2026-12-22 · [x-20-dyna-soar Frame artwork and prompts](FRAME_ART_X_20_DYNA_SOAR_2026-12-22.md)
 
 - 2026-12-23 · [manned-orbiting-laboratory Frame artwork and prompts](FRAME_ART_MANNED_ORBITING_LABORATORY_2026-12-23.md)
+
+- 2026-12-24 · [volkshalle Frame artwork and prompts](FRAME_ART_VOLKSHALLE_2026-12-24.md)

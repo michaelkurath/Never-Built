@@ -1164,7 +1164,9 @@
       "image_url_wide": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/volkshalle-master-2x1.jpg",
       "image_url": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/responsive-v2/volkshalle-standard-4x3.jpg",
       "image_kind": "ai_artistic_reconstruction",
-      "image_alt": "Critical monochrome architectural-model interpretation of the unbuilt Great Hall’s immense domed mass at the end of an empty axis."
+      "image_alt": "Critical monochrome architectural-model interpretation of the unbuilt Great Hall’s immense domed mass at the end of an empty axis.",
+      "image_url_frame_landscape": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/volkshalle-landscape.jpg",
+      "image_url_frame_portrait": "https://raw.githubusercontent.com/michaelkurath/Never-Built/main/assets/exhibits/frame/volkshalle-portrait.jpg"
     },
     {
       "id": "saarinen-tribune-tower",
