@@ -1,0 +1,13 @@
+# GREAT HALL (VOLKSHALLE) · 24 December 2026
+
+The [Danish Architecture Center](https://dac.dk/en/magazine/nazi-architecture-and-propaganda-hitlers-germania) describes the hall as Nazi propaganda and confirms it was never built. An [archival photograph of the 1939 Germania planning model](https://germanhistorydocs.org/en/nazi-germany-1933-1945/model-of-the-world-capital-germania-following-plans-by-albert-speer-1939) documents the hall's appearance. [Berliner Unterwelten](https://www.berliner-unterwelten.de/mythos-germania/dauerausstellung.html) displays a later Germania model made for the film Downfall. [Berlin's official guide](https://www.berlin.de/en/museums/8040371-3104050-schwerbelastungskoerper.en.html) identifies the surviving load-test structure as a separate project for the proposed triumphal arch. The artwork shows an imagined study maquette without regime symbols.
+
+Original artistic reconstructions generated with OpenAI ImageGen. Separate compositions exported as RGB JPEG with embedded sRGB, Lanczos fit, quality 83 and 4:4:4 chroma. Physical Spectra 6 review remains pending.
+
+## [Landscape](../assets/exhibits/frame/volkshalle-landscape.jpg) · 2560 × 1440
+
+Original neutral museum gouache study of a small-scale architectural planning maquette of the unbuilt Volkshalle (Great Hall), a monument intended as Nazi propaganda. Treat it critically as a cold oversized object isolated on an archivist’s workbench, with a blocky square base, restrained columned entry and enormous low hemispherical dome topped with a small plain cylindrical cap. Muted grey-green maquette with plain wood plinth, warm archival paper backdrop. No insignia, flags, eagle, political figures, crowds, heroic lighting or captions. Keep model edges readable at distance. Wide 16:9 three-quarter side view with the entire model left of centre at table level and a broad quiet ochre wall upper right.
+
+## [Portrait](../assets/exhibits/frame/volkshalle-portrait.jpg) · 1440 × 2560
+
+Original neutral museum gouache study of a small-scale architectural planning maquette of the unbuilt Volkshalle (Great Hall), a monument intended as Nazi propaganda. Treat it critically as a cold oversized object isolated on an archivist’s workbench, with a blocky square base, restrained columned entry and enormous low hemispherical dome topped with a small plain cylindrical cap. Muted grey-green maquette with plain wood plinth, warm archival paper backdrop. No insignia, flags, eagle, political figures, crowds, heroic lighting or captions. Keep model edges readable at distance. Tall 9:16 separate high oblique view that looks across the dome toward its deep square base, dome and plinth in lower left and centre, quiet ochre wall upper right.
