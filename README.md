@@ -29,6 +29,16 @@ Live exhibits have monochrome artistic interpretations in 4:3 and 2:1 exports. T
 
 Thirteen separate candidates remain in the [research queue](data/candidates.json), including the new Gordon Strong Automobile Objective proposal (23/25). Candidates stay outside the live rotation and website until promoted. Ratings are provisional editorial judgements; models, drawings, exhibition material and partial tests are explicitly distinguished from completed projects.
 
+## The museum collection
+
+[Install NEVER BUILT on TRMNL](https://trmnl.com/recipes/never-built-498879) · [Explore the companion website](https://michaelkurath.github.io/Never-Built/)
+
+Discover the other independently installable recipes in the same illustrated museum collection:
+
+- [STILL HERE](https://trmnl.com/recipes/still-here-498915) — Unexpected survivors.
+- [GOODBYE](https://trmnl.com/recipes/goodbye-467205) — Things we have lost.
+- [BUILT](https://trmnl.com/recipes/built-543792) — How engineering made landmarks real.
+
 ## Choose exhibits
 
 Set **Exhibit rotation** to **My Selection** and open **Choose exhibits**. Copy your selection from the catalogue picker and paste it into **My exhibits**. A single title stays on screen. Several titles use the normal refresh and rotation rules. Your selection can span categories. **Full Collection** is the default, and it also applies when no selected titles are available. Choose **Frame** under **Display edition** to use **My Frame exhibits**, which lists exhibits with both colour orientations. The companion website marks those titles as Frame-ready.
@@ -39,7 +49,7 @@ Seven exhibits have separate 16:9 landscape and 9:16 portrait colour illustratio
 
 ## TRMNL setup
 
-1. Open the existing NEVER BUILT private plugin (`498879`) in TRMNL.
+1. Open the existing NEVER BUILT recipe master (`498879`) in TRMNL.
 2. On its GitHub sync card, import the latest changes from this repository. Leave the repository folder blank; the plugin files are in `src/`.
 3. Verify the polling URL, Node serverless transform, shared markup, four layouts and category field were imported. Enable Saved State for the transform.
 4. Force Refresh and review the preview. Choose all categories or one category; Clear Saved State restarts the rotation.
