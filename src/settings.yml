@@ -18,10 +18,7 @@ custom_fields:
   field_type: author_bio
   name: About NEVER BUILT
   category: custom,education
-  description: >-
-    A rotating museum of real proposals for buildings, vehicles, and inventions that never became reality. Discover extraordinary ambitions through sourced accounts of why each project stayed unbuilt, how far the idea developed, and what drawings, models, prototypes or partial construction remain. Original interpretive artwork shows the proposal, not an archival photograph. Pick a category or select individual exhibits using the catalogue picker; the saved rotation avoids repeating exhibits until the selected pool has cycled. Classic layouts are included for OG and X, and the growing collection of colour illustrations offers separate horizontal and vertical compositions for Frame, with optional captions.
-    <br><br>Explore the related museums by Michael Kurath:
-    <a href="https://trmnl.com/recipes/still-here-498915">STILL HERE</a> (unexpected survivors); <a href="https://trmnl.com/recipes/goodbye-467205">GOODBYE</a> (things we have lost); <a href="https://trmnl.com/recipes/built-543792">BUILT</a> (how engineering made landmarks real).
+  description: 'A rotating museum of real proposals for buildings, vehicles, and inventions that never became reality. Discover extraordinary ambitions through sourced accounts of why each project stayed unbuilt, how far the idea developed, and what drawings, models, prototypes or partial construction remain. Original interpretive artwork shows the proposal, not an archival photograph. Pick a category or select individual exhibits using the catalogue picker; the saved rotation avoids repeating exhibits until the selected pool has cycled. Classic layouts are included for OG and X, and the growing collection of colour illustrations offers separate horizontal and vertical compositions for Frame, with optional captions. <br><br>Explore the related museums by Michael Kurath: <a href="https://trmnl.com/recipes/still-here-498915">STILL HERE</a> (unexpected survivors); <a href="https://trmnl.com/recipes/goodbye-467205">GOODBYE</a> (things we have lost); <a href="https://trmnl.com/recipes/built-543792">BUILT</a> (how engineering made landmarks real).'
   github_url: https://github.com/michaelkurath/Never-Built
   learn_more_url: https://michaelkurath.github.io/Never-Built/
 - keyname: category
